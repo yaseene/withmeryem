@@ -20,7 +20,7 @@
   --blue:#1d6fb8; --red:#d64545; --line:#ddd2bc; --chip:#fffdf7; --shadow:0 10px 28px rgba(23,32,42,.12);
   --radius:18px;
   --footer-bg:var(--ink); --footer-ink:var(--paper); --on-accent:#fff;
-  --tag-bg:var(--ink); --tag-ink:var(--paper); --seg-bg:var(--ink); --seg-ink:var(--paper);
+  --seg-bg:var(--ink); --seg-ink:var(--paper);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--paper)}
@@ -192,7 +192,6 @@ figure.shot figcaption{color:var(--muted);font-size:.92rem;margin-top:8px}
   background:var(--paper2);border:1px solid var(--line);border-radius:var(--radius);
   padding:20px 24px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:20px;
 }
-.secondary-strip .tag{background:var(--tag-bg);color:var(--tag-ink);border-radius:999px;padding:3px 14px;font-size:.85rem;font-weight:700;flex:none}
 .secondary-strip p{margin:0;color:var(--muted)}
 
 /* inner pages */
@@ -329,7 +328,6 @@ ar:{
     ["هل أستطيع تغيير موعد درسي؟","نعم. تُنشر مهلة التغيير مع تقويم الحجز."],
     ["كيف أدفع؟","تصلك تفاصيل الدفع قبل تأكيد الحجز، بعملة تقبلها مريم."]
   ],
-  turkishTag:"عرض إضافي",
   turkishText:"تخصّص مريم الأساسي هو تعليم العربية. وتقدّم أيضًا دروسًا في اللغة التركية كعرض ثانوي — صفحتها الخاصة تُنشر قريبًا على turkish.withmeryem.online.",
   finalQ:"مَاذَا تُرِيدُ أَنْ تَقُولَ؟",
   programsTitle:"المسارات",
@@ -465,7 +463,6 @@ en:{
     ["Can I change my lesson time?","Yes. The notice period is published together with the booking calendar."],
     ["How do I pay?","Payment details are shared with you before a booking is confirmed, in a currency Meryem accepts."]
   ],
-  turkishTag:"Also available",
   turkishText:"Arabic is Meryem’s speciality. She also teaches Turkish as a secondary offer — its own page is coming soon at turkish.withmeryem.online.",
   finalQ:"مَاذَا تُرِيدُ أَنْ تَقُولَ؟",
   programsTitle:"Programs",
@@ -601,7 +598,6 @@ tr:{
     ["Ders saatimi değiştirebilir miyim?","Evet. Bildirim süresi, randevu takvimiyle birlikte yayımlanacak."],
     ["Ödemeyi nasıl yaparım?","Ödeme bilgileri, randevunuz onaylanmadan önce Meryem’in kabul ettiği para birimiyle size iletilir."]
   ],
-  turkishTag:"Ayrıca",
   turkishText:"Meryem’in asıl uzmanlığı Arapça öğretmektir. İkinci bir hizmet olarak Türkçe dersleri de verir — kendi sayfası yakında turkish.withmeryem.online adresinde yayımlanacak.",
   finalQ:"مَاذَا تُرِيدُ أَنْ تَقُولَ؟",
   programsTitle:"Programlar",
@@ -804,7 +800,7 @@ function homeHTML(lang){
   "</div></section>"+
 
   '<section class="block"><div class="wrap"><h2>'+esc(t.faqTitle)+'</h2><div class="faq">'+faq+"</div>"+
-    '<div class="secondary-strip"><span class="tag">'+esc(t.turkishTag)+"</span><p>"+esc(t.turkishText)+"</p></div>"+
+    '<div class="secondary-strip"><p>'+esc(t.turkishText)+"</p></div>"+
     '<div class="final-q" lang="ar" dir="rtl">'+esc(t.finalQ)+"</div>"+
   "</div></section>";
 }
@@ -838,7 +834,7 @@ function aboutHTML(lang){
     "<h2>"+esc(t.qualT)+"</h2><p>"+esc(t.qual)+"</p></div>"+
     '<p style="margin-top:24px"><a class="cta" href="'+href(lang,"pricing-book")+'">'+ICONS.cal+esc(t.bookTrial)+"</a></p></div>"+
     "</div></div>"+
-    '<section class="block"><div class="wrap"><div class="secondary-strip"><span class="tag">'+esc(t.turkishTag)+"</span><p>"+esc(t.turkishText)+"</p></div></div></section>";
+    '<section class="block"><div class="wrap"><div class="secondary-strip"><p>'+esc(t.turkishText)+"</p></div></div></section>";
 }
 
 function pricingHTML(lang){
